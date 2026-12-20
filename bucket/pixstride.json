@@ -1,0 +1,31 @@
+{
+    "version": "1.0.0",
+    "description": "Portable image viewer for Windows x64",
+    "homepage": "https://github.com/pachi-qwq/pixstride",
+    "license": "MIT OR Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/pachi-qwq/pixstride/releases/download/v1.0.0/pixstride-windows-x64.zip",
+            "hash": "93eac6f796ebeca76773e9ad2d6a3df80cd3e22cd0275e312c2348ca55e58278"
+        }
+    },
+    "bin": "pixstride.exe",
+    "shortcuts": [
+        [
+            "pixstride.exe",
+            "Pixstride"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/pachi-qwq/pixstride/releases/download/v$version/pixstride-windows-x64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt",
+            "regex": "(?m)^([a-f0-9]{64})  pixstride-windows-x64\\.zip\\s*$"
+        }
+    }
+}
