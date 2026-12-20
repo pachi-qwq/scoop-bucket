@@ -1,6 +1,6 @@
 # Pachi's Scoop bucket
 
-This bucket packages [Pixstride 1.0.0](https://github.com/pachi-qwq/pixstride/releases/tag/v1.0.0),
+This bucket packages [Pixstride 1.0.1](https://github.com/pachi-qwq/pixstride/releases/tag/v1.0.1),
 a portable image viewer for Windows x64.
 
 ## Install
@@ -26,7 +26,7 @@ scoop update pixstride
 
 ## 简体中文
 
-本桶提供 Windows x64 便携看图程序 [Pixstride 1.0.0](https://github.com/pachi-qwq/pixstride/releases/tag/v1.0.0)。
+本桶提供 Windows x64 便携看图程序 [Pixstride 1.0.1](https://github.com/pachi-qwq/pixstride/releases/tag/v1.0.1)。
 
 ### 安装
 
